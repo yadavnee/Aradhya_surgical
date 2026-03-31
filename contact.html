@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Aradhya Surgical for laparoscopic instrument supply, repairs, and bulk orders. We serve hospitals and clinics across India.">
+  <title>Contact Us | Aradhya Surgical</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <div class="navbar__logo-icon">🏥</div>
+        Aradhya Surgical
+      </a>
+      <div class="navbar__links" id="navLinks">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="about.html" class="navbar__link">About Us</a>
+        <a href="products.html" class="navbar__link">Products</a>
+        <a href="repair.html" class="navbar__link">Repair Services</a>
+        <a href="contact.html" class="navbar__link active">Contact</a>
+        <a href="faq.html" class="navbar__link">FAQ</a>
+        <div class="navbar__cta">
+          <a href="quote.html" class="btn btn--primary btn--sm">Get Quote</a>
+        </div>
+      </div>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Get in touch with our team for inquiries and support</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> / <span>Contact</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT CONTENT -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        
+        <!-- CONTACT INFO -->
+        <div class="contact-info-card reveal">
+          <h3>Contact Details</h3>
+          <p>We are available from Monday to Saturday, 9:00 AM to 7:00 PM (IST). Need immediate help? Message us on WhatsApp!</p>
+          
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">📞</div>
+            <div>
+              <div class="contact-info-item__label">Phone / WhatsApp</div>
+              <div class="contact-info-item__value">+91 98765 43210</div>
+            </div>
+          </div>
+          
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">📧</div>
+            <div>
+              <div class="contact-info-item__label">Email Address</div>
+              <div class="contact-info-item__value">info@aradhyasurgical.com</div>
+            </div>
+          </div>
+          
+          <div class="contact-info-item">
+            <div class="contact-info-item__icon">📍</div>
+            <div>
+              <div class="contact-info-item__label">Corporate Office & Service Center</div>
+              <div class="contact-info-item__value">Aradhya Surgical, Ring Road,<br>Surat, Gujarat, India – 395003</div>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <p>Connect With Us</p>
+            <div class="contact-social__links">
+              <a href="#" aria-label="Facebook">📘</a>
+              <a href="#" aria-label="Instagram">📷</a>
+              <a href="#" aria-label="LinkedIn">💼</a>
+              <a href="#" aria-label="Twitter">✖️</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- CONTACT FORM -->
+        <div class="form-card reveal" style="max-width: 100%; box-shadow: none; border: 1px solid rgba(10, 61, 98, 0.08); padding: 40px;">
+          <h3 style="text-align: left; margin-bottom: 24px;">Send us a Message</h3>
+          
+          <div class="form-content">
+            <form class="validated-form" id="contactForm" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Your Name <span class="text-accent">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="John Doe" required>
+                  <div class="error-msg">Please enter your name</div>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number <span class="text-accent">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="10-digit number" required>
+                  <div class="error-msg">Please enter a valid phone number</div>
+                </div>
+              </div>
+              
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com">
+              </div>
+              
+              <div class="form-group">
+                <label for="subject">Subject <span class="text-accent">*</span></label>
+                <input type="text" id="subject" name="subject" placeholder="General Inquiry / Bulk Order" required>
+                <div class="error-msg">Please enter a subject</div>
+              </div>
+              
+              <div class="form-group">
+                <label for="message">Your Message <span class="text-accent">*</span></label>
+                <textarea id="message" name="message" placeholder="How can we help you?" required></textarea>
+                <div class="error-msg">Please type your message</div>
+              </div>
+              
+              <div class="form-submit" style="text-align: left;">
+                <button type="submit" class="btn btn--primary">Send Message</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="form-success">
+            <div class="form-success__icon">✓</div>
+            <h3>Message Sent!</h3>
+            <p>Thank you for contacting Aradhya Surgical. Our customer support team will reply within 24 hours.</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- MAP SECTION -->
+      <div class="map-placeholder reveal">
+        <div style="text-align: center;">
+          <div style="font-size: 2rem; margin-bottom: 10px;">🗺️</div>
+          <p>Interactive Google Map Placeholder</p>
+          <span style="font-size: 0.8rem;">(Embed actual Google Maps iframe here during deployment)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">🏥 Aradhya Surgical</div>
+          <p class="footer__brand-desc">India's trusted partner for laparoscopic instrument supply and repair. Serving hospitals, surgeons, and clinics since 2010.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="repair.html">Repair Services</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact Info</h4>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📧</span>
+            <span>info@aradhyasurgical.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        &copy; 2025 Aradhya Surgical. All Rights Reserved. | Made with ❤️ in India
+      </div>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <div class="whatsapp-float">
+    <div class="whatsapp-float__tooltip">Chat with us on WhatsApp!</div>
+    <a href="https://wa.me/919876543210?text=Hi%2C%20I%20have%20an%20inquiry" target="_blank" class="whatsapp-float__btn" aria-label="Chat on WhatsApp">
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 0h-.008C7.174 0 0 7.176 0 16c0 3.5 1.128 6.744 3.046 9.378L1.054 31.29l6.118-1.96A15.9 15.9 0 0016.004 32C24.826 32 32 24.822 32 16S24.826 0 16.004 0zm9.338 22.594c-.39 1.1-1.932 2.014-3.18 2.28-.852.18-1.964.324-5.71-1.228-4.8-1.986-7.886-6.857-8.126-7.176-.23-.318-1.932-2.573-1.932-4.907s1.222-3.482 1.656-3.96c.434-.478.948-.598 1.264-.598.316 0 .632.003.908.016.29.014.682-.11 1.068.814.39.94 1.33 3.246 1.448 3.483.118.236.196.512.04.818-.158.316-.236.512-.474.79-.236.277-.498.618-.71.83-.238.236-.486.494-.21.968.278.474 1.234 2.034 2.65 3.296 1.82 1.622 3.354 2.124 3.828 2.362.474.236.75.198 1.028-.118.278-.318 1.184-1.382 1.5-1.858.316-.478.632-.396 1.066-.236.434.158 2.742 1.293 3.214 1.53.472.236.788.354.906.552.116.196.116 1.146-.274 2.248z"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Request a free quote for new laparoscopic instruments or submit a repair inquiry online. Fast response within 24 hours.">
+  <title>Request Quote / Repair | Aradhya Surgical</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="background: var(--clr-off-white);">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="index.html" class="navbar__logo">
+        <div class="navbar__logo-icon">🏥</div>
+        Aradhya Surgical
+      </a>
+      <div class="navbar__links" id="navLinks">
+        <a href="index.html" class="navbar__link">Home</a>
+        <a href="products.html" class="navbar__link">Products</a>
+        <a href="repair.html" class="navbar__link">Repair Services</a>
+        <a href="contact.html" class="navbar__link">Contact</a>
+      </div>
+      <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- FORM SECTION -->
+  <section class="section" style="padding-top: 140px;">
+    <div class="container">
+      <div class="section__header reveal">
+        <h1 class="section__title">Request Quote or Repair</h1>
+        <p class="section__subtitle">Fill out the details below, and our team will get back to you within 24 hours with pricing and next steps.</p>
+      </div>
+
+      <div class="form-card reveal">
+        <div class="form-content">
+          <h3>Your Request Details</h3>
+          <form class="validated-form" id="quoteForm" novalidate>
+            
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name / Doctor Name <span class="text-accent">*</span></label>
+                <input type="text" id="fname" name="fname" placeholder="Dr. XYZ" required>
+                <div class="error-msg">This field is required</div>
+              </div>
+              <div class="form-group">
+                <label for="hospital">Hospital / Clinic Name</label>
+                <input type="text" id="hospital" name="hospital" placeholder="City Hospital">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp Number <span class="text-accent">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number" required>
+                <div class="error-msg">Please enter a valid 10-digit number</div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address <span class="text-accent">*</span></label>
+                <input type="email" id="email" name="email" placeholder="doctor@clinic.com" required>
+                <div class="error-msg">Please enter a valid email</div>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="city">City / State <span class="text-accent">*</span></label>
+                <input type="text" id="city" name="city" placeholder="e.g. Mumbai, Maharashtra" required>
+                <div class="error-msg">This field is required</div>
+              </div>
+              <div class="form-group">
+                <label for="reqType">Request Type <span class="text-accent">*</span></label>
+                <select id="reqType" name="reqType" required>
+                  <option value="" disabled selected>Select an option</option>
+                  <option value="buy">Purchase New Instruments</option>
+                  <option value="repair">Repair Damaged Instruments</option>
+                  <option value="AMC">Annual Maintenance Contract (AMC)</option>
+                  <option value="other">Other Inquiry</option>
+                </select>
+                <div class="error-msg">Please select a request type</div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="instrument">Instrument Name / Category <span class="text-accent">*</span></label>
+              <input type="text" id="instrument" name="instrument" placeholder="e.g. 5mm Maryland Grasper, Stryker Camera" required>
+              <div class="error-msg">This field is required</div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Detailed Description / Issue <span class="text-accent">*</span></label>
+              <textarea id="message" name="message" placeholder="Please describe what you need to purchase or what needs to be repaired..." required></textarea>
+              <div class="error-msg">Please describe your request</div>
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn btn--primary">Submit Request 🚀</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="form-success">
+          <div class="form-success__icon">✓</div>
+          <h3>Request Received Successfully!</h3>
+          <p>Thank you for reaching out to Aradhya Surgical. Our executive will review your requirements and contact you shortly on your provided phone number.</p>
+          <br>
+          <a href="index.html" class="btn btn--outline-dark">Return to Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">🏥 Aradhya Surgical</div>
+          <p class="footer__brand-desc">India's trusted partner for laparoscopic instrument supply and repair. Serving hospitals, surgeons, and clinics since 2010.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="repair.html">Repair Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact Info</h4>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📞</span>
+            <span>+91 98765 43210</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon">📧</span>
+            <span>info@aradhyasurgical.com</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        &copy; 2025 Aradhya Surgical. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
